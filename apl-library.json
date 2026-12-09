@@ -1,20 +1,20 @@
 {
-  "name": "prodict",
-  "package": "prodict",
-  "version": "1.0.0",
-  "title": "مكتبة prodict — مكتبة prodict للغة APL للغة APL",
-  "description": "مكتبة prodict للغة APL. كلمات عربية للغة APL تلف حزمة prodict.",
-  "entry": "prodict_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prodict"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prodict"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prodict"
+ "name": "prodict",
+ "package": "prodict",
+ "version": "1.0.0",
+ "title": "مكتبة prodict للغة APL",
+ "description": "مكتبة prodict للغة APL. كلمات عربية للغة APL تلف حزمة prodict.",
+ "entry": "prodict_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prodict"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prodict"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prodict"
 }

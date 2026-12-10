@@ -3,7 +3,7 @@
  "package": "prodict",
  "version": "1.0.0",
  "title": "مكتبة prodict للغة APL",
- "description": "مكتبة prodict للغة APL. كلمات عربية للغة APL تلف حزمة prodict.",
+ "description": "قواميس بسمات نقطية بأسماء عربية: الأنواع والتحويل إلى قاموس.",
  "entry": "prodict_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
